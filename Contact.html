@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact Saif Ahmad about web development and portfolio inquiries.">
+    <meta name="theme-color" content="#f8f8f6">
+    <title>Contact — Saif Ahmad</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand" href="Index.html#home" aria-label="Saif Ahmad home">SA<span>.</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+                <a class="nav-link" href="Index.html#home">Home</a><a class="nav-link" href="Index.html#about">About</a><a class="nav-link" href="Index.html#projects">Projects</a><a class="nav-link" href="Index.html#resume">Resume</a><a class="nav-link" href="Index.html#contact">Contact</a>
+                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.6A8.5 8.5 0 0 1 8.4 3.8 8.5 8.5 0 1 0 20.2 15.6Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
+            </nav>
+        </div>
+    </header>
+    <main id="main" class="contact-section subpage-contact section-wrap">
+        <div class="contact-heading">
+            <p class="section-kicker">HAVE A QUESTION OR IDEA?</p>
+            <h1>Let’s start a<br><em>conversation.</em></h1>
+            <p>Fill in the form and your email app will open with the message ready to send. This site does not send or store messages.</p>
+            <div class="contact-details"><a href="mailto:saifkhanz1122@gmail.com">saifkhanz1122@gmail.com</a><a href="tel:+923303002758">+92 330 3002758</a></div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+                <div class="field"><label for="contact-name">Your name</label><input id="contact-name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Name"></div>
+                <div class="field"><label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+            </div>
+            <div class="field"><label for="contact-subject">Subject</label><input id="contact-subject" name="subject" type="text" required minlength="2" placeholder="What’s this about?"></div>
+            <div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="4" required minlength="10" placeholder="Write your message..."></textarea></div>
+            <button class="button button-dark submit-button" type="submit">Continue to email <span aria-hidden="true">↗</span></button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+    </main>
+    <footer class="site-footer"><div class="section-wrap footer-bottom"><span>© <span data-current-year>2026</span> SAIF AHMAD</span><a href="Index.html">BACK TO PORTFOLIO ↑</a></div></footer>
+</body>
+</html>
